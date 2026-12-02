@@ -1,0 +1,13 @@
+class,train,val,test
+benign,17972,3851,3852
+gafgyt_combo,2178,467,466
+gafgyt_junk,1096,235,234
+gafgyt_scan,1088,233,233
+gafgyt_tcp,3396,728,728
+gafgyt_udp,3768,807,808
+mirai_ack,9805,2101,2101
+mirai_scan,8966,1921,1921
+mirai_syn,11099,2378,2379
+mirai_udp,19459,4170,4170
+mirai_udpplain,8067,1729,1729
+total,86894,18620,18621

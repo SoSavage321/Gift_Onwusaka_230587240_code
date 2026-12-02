@@ -1,0 +1,25 @@
+{
+  "processor": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "physical_cores": 1,
+  "logical_processors": 2,
+  "cpus_available_to_process": 2,
+  "installed_memory_gb": 12.67,
+  "cgroup_memory_limit_mb": null,
+  "os": "Linux 6.6.159+",
+  "os_version": "#1 SMP Thu Oct 22 03:07:54 UTC 2026",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "imbalanced-learn": "0.14.2",
+    "shap": "0.54.1",
+    "lime": "0.2.0.1",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "seaborn": "0.13.2",
+    "joblib": "1.6.0",
+    "psutil": "5.9.5",
+    "pyarrow": "23.0.1"
+  }
+}

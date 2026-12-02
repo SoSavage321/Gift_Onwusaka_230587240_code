@@ -1,0 +1,10 @@
+device,benign,gafgyt_combo,gafgyt_junk,gafgyt_scan,gafgyt_tcp,gafgyt_udp,mirai_ack,mirai_scan,mirai_syn,mirai_udp,mirai_udpplain
+Danmini_Doorbell,40395,59718,29068,29849,85227,100182,102195,107685,122573,237665,81982
+Ecobee_Thermostat,13111,0,1748,1,2650,5625,113285,43192,116807,151481,87368
+Ennio_Doorbell,35410,5,171,12,6038,6,0,0,0,0,0
+Philips_B120N10_Baby_Monitor,165141,1419,0,0,296,0,2,1002,1180,3,1
+Provision_PT_737E_Security_Camera,55169,1068,306,110,2674,0,60554,96781,65746,156248,56681
+Provision_PT_838_Security_Camera,93992,0,0,0,0,0,0,4645,0,2617,0
+Samsung_SNH_1011_N_Webcam,49559,0,0,0,0,1852,0,0,0,0,0
+SimpleHome_XCS7_1002_WHT_Security_Camera,42784,0,0,1,0,0,558,2846,8919,4740,6
+SimpleHome_XCS7_1003_WHT_Security_Camera,17936,3,0,1114,145,0,3550,0,1890,3219,4470

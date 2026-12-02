@@ -1,0 +1,7 @@
+{
+  "backend": "colab",
+  "repeats": 3,
+  "cpu_cores": 1,
+  "memory_limit_mb": 512,
+  "constrained": true
+}

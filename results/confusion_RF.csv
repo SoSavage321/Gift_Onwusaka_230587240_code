@@ -1,0 +1,12 @@
+,benign,gafgyt_combo,gafgyt_junk,gafgyt_scan,gafgyt_tcp,gafgyt_udp,mirai_ack,mirai_scan,mirai_syn,mirai_udp,mirai_udpplain
+benign,3852,0,0,0,0,0,0,0,0,0,0
+gafgyt_combo,1,465,0,0,0,0,0,0,0,0,0
+gafgyt_junk,0,0,234,0,0,0,0,0,0,0,0
+gafgyt_scan,0,0,0,233,0,0,0,0,0,0,0
+gafgyt_tcp,1,0,0,0,622,105,0,0,0,0,0
+gafgyt_udp,2,0,0,0,0,806,0,0,0,0,0
+mirai_ack,0,0,0,0,1,0,2099,1,0,0,0
+mirai_scan,0,0,0,0,0,0,0,1921,0,0,0
+mirai_syn,0,0,0,0,0,0,0,0,2379,0,0
+mirai_udp,0,0,0,0,0,0,0,0,0,4170,0
+mirai_udpplain,0,0,0,0,0,0,0,0,0,0,1729

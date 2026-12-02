@@ -1,0 +1,15 @@
+{
+  "n_paired_scores": 10,
+  "friedman_chi2": 39.28,
+  "friedman_p": 6.097700205295569e-08,
+  "kendall_w": 0.982,
+  "mean_ranks": {
+    "DT": 3.0,
+    "RF": 2.0,
+    "LR": 4.1,
+    "NB": 4.9,
+    "GB": 1.0
+  },
+  "friedman_significant": true,
+  "post_hoc_reported": true
+}
